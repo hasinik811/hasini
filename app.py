@@ -12,7 +12,7 @@ product = [
     {"id":5, "name": "Potatoes", "price": 35}
 ]
 cart = []
-orders = =[]
+orders = []
 
 #Home page
 @app.route("/")
