@@ -4,7 +4,7 @@ import os
 app = Flask(__name__)
 
 #Grocery products
-product = [
+products = [
     {"id":1, "name": "Rice", "price": 60},
     {"id":2, "name": "Milk", "price": 30},
     {"id":3, "name": "Sugar", "price": 45},
